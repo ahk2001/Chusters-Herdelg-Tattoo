@@ -1,0 +1,215 @@
+{
+  "brand": {
+    "name": "Chuster Tattoo",
+    "tagline": "Estudio de Tatuajes",
+    "city": "Écija",
+    "neighborhood": "Parque de Lourdes",
+    "year": "2026"
+  },
+  "seo": {
+    "title": "CHUSTER TATTOO — Estudio de Tatuajes en Écija (Sevilla)",
+    "description": "Estudio de tatuajes en Écija, Sevilla. Especialistas en Blackwork, Grabado, Realismo en negro y gris y piezas de gran formato bajo protocolo sanitario homologado."
+  },
+  "contact": {
+    "whatsapp": "34657428154",
+    "phone_display": "+34 657 42 81 54",
+    "instagram_handle": "chusters_herdelg",
+    "instagram_url": "https://www.instagram.com/chusters_herdelg/",
+    "address": "Av. de Andalucía, 30, Local 5 · 41400 Écija, Sevilla",
+    "schedule": "Lunes a Sábado · 10:30 a 20:00 (con cita previa)",
+    "maps_query": "Chusters Herdelg Tattoo Studio, Avenida de Andalucía 30, 41400 Écija, Sevilla, España",
+    "whatsapp_default_msg": "Hola Chuster Tattoo, quiero pedir presupuesto para un tatuaje."
+  },
+  "legal": {
+    "company_name": "Chusters Herdelg Tattoo Studio",
+    "legal_address": "Avenida de Andalucía, 30, Local 5, 41400 Écija, Sevilla, España",
+    "health_registry_region": "Andalucía",
+    "nif_cif": "",
+    "email": ""
+  },
+  "images": {
+    "hero_desktop": "assets/images/homedesktop.png",
+    "hero_mobile": "assets/images/homemobile.png",
+    "studio_space": "assets/images/studio-space.png"
+  },
+  "works_section": {
+    "statement_html": "Piezas reales <span>sin filtros ni retoques.</span> Tinta sólida, trazo preciso y cicatrización honesta <span>en nuestra piel.</span>",
+    "items": [
+      {
+        "video": "assets/videos/video-01.mp4",
+        "alt": "Vídeo de manga completa en blackwork geométrico ornamental con peonías",
+        "title": "Geometría y peonías",
+        "category": "blackwork",
+        "artist": "Chusters Herdelg",
+        "style_label": "Blackwork · Manga completa",
+        "year": "2025",
+        "caption": "BLACKWORK / CHUSTERS HERDELG · BRAZO COMPLETO · GEOMETRÍA ORNAMENTAL Y PEONÍAS"
+      },
+      {
+        "video": "assets/videos/video-02.mp4",
+        "alt": "Vídeo de tatuaje estilo grabado oscuro de jinete esquelético en hombro y brazo",
+        "title": "Jinete espectral",
+        "category": "blackwork",
+        "artist": "Chusters Herdelg",
+        "style_label": "Grabado · Brazo superior",
+        "year": "2025",
+        "caption": "GRABADO / CHUSTERS HERDELG · HOMBRO Y BÍCEPS · DARK FANTASY EN TRAZO Y PUNTILLISMO"
+      },
+      {
+        "video": "assets/videos/video-03.mp4",
+        "alt": "Vídeo de tatuaje realista en blanco y negro de momia egipcia y ojo de Horus en antebrazo",
+        "title": "Reliquia egipcia",
+        "category": "realismo",
+        "artist": "Chusters Herdelg",
+        "style_label": "Realismo · Antebrazo",
+        "year": "2025",
+        "caption": "REALISMO / CHUSTERS HERDELG · ANTEBRAZO · SOMBRAS EN NEGRO Y GRIS"
+      },
+      {
+        "video": "assets/videos/video-04.mp4",
+        "alt": "Vídeo de tatuaje de máscara Oni japonesa con peonía en antebrazo",
+        "title": "Máscara Oni y peonía",
+        "category": "realismo",
+        "artist": "Chusters Herdelg",
+        "style_label": "Black & Grey · Antebrazo",
+        "year": "2025",
+        "caption": "BLACK & GREY / CHUSTERS HERDELG · ANTEBRAZO · MÁSCARA ONI Y FLORES EN SOMBRA SUAVE"
+      },
+      {
+        "video": "assets/videos/video-05.mp4",
+        "alt": "Vídeo de tatuaje surrealista estilo grabado de criatura con múltiples ojos en antebrazo",
+        "title": "Entidad surrealista",
+        "category": "blackwork",
+        "artist": "Chusters Herdelg",
+        "style_label": "Grabado · Antebrazo",
+        "year": "2025",
+        "caption": "GRABADO / CHUSTERS HERDELG · ANTEBRAZO · COMPOSICIÓN ORGÁNICA EN LÍNEA FINA Y TEXTURA"
+      }
+    ]
+  },
+  "artist": {
+    "role_eyebrow": "Artista residente · Fundador",
+    "name": "Chusters Herdelg",
+    "specialty": "Blackwork, Grabado & Realismo",
+    "image": "assets/images/artist-01.png",
+    "alt": "Chusters Herdelg, tatuador especialista en Blackwork, Grabado y Realismo en Écija"
+  },
+  "showcase": {
+    "eyebrow": "Archivo técnico · Sin filtros",
+    "heading": "Piezas en detalle",
+    "items": [
+      {
+        "image": "assets/images/tattoo-01.jpg",
+        "alt": "Tatuaje de manga completa con mandala geométrico, hexágonos en puntillismo y peonías en blackwork",
+        "tab_title": "Mandala y peonías",
+        "tab_subtitle": "Blackwork · Chusters Herdelg",
+        "stage_title": "Manga geométrica y botánica",
+        "desc": "Integración de mandala en hombro, entramado hexagonal en puntillismo y peonías en negativo con negros sólidos adaptados a la anatomía del brazo.",
+        "artist": "Chusters Herdelg",
+        "zone": "Brazo completo",
+        "duration": "Proyecto en varias sesiones",
+        "style": "Blackwork"
+      },
+      {
+        "image": "assets/images/tattoo-02.jpg",
+        "alt": "Tatuaje de manga completa de Zeus, Cerbero y cráneo en llamas en blackwork y grabado",
+        "tab_title": "Zeus y Cerbero",
+        "tab_subtitle": "Grabado · Chusters Herdelg",
+        "stage_title": "Mitología clásica en manga",
+        "desc": "Composición narrativa continua desde el hombro hasta la muñeca combinando línea de grabado, texturas en dotwork y contraste profundo en negro.",
+        "artist": "Chusters Herdelg",
+        "zone": "Brazo completo",
+        "duration": "Proyecto en varias sesiones",
+        "style": "Grabado / Blackwork"
+      },
+      {
+        "image": "assets/images/tattoo-03.jpg",
+        "alt": "Tatuaje de espalda completa de máscara Barong ornamental en blackwork",
+        "tab_title": "Barong ornamental",
+        "tab_subtitle": "Gran formato · Chusters Herdelg",
+        "stage_title": "Espalda completa Barong",
+        "desc": "Pieza de gran formato simétrica que abarca toda la espalda con volutas ornamentales, sombreado de arrastre y líneas de alto calibre.",
+        "artist": "Chusters Herdelg",
+        "zone": "Espalda completa",
+        "duration": "Proyecto en varias sesiones",
+        "style": "Blackwork Ornamental"
+      },
+      {
+        "image": "assets/images/tattoo-04.jpg",
+        "alt": "Tatuaje de brazo con dragón y caballero medieval estilo grabado oscuro y puntillismo",
+        "tab_title": "Dragón y caballero",
+        "tab_subtitle": "Dark Fantasy · Chusters Herdelg",
+        "stage_title": "Dragón y caballero medieval",
+        "desc": "Escena de fantasía oscura ejecutada con textura de grabado, puntillismo denso en las escamas y transiciones suaves entre humo y armadura.",
+        "artist": "Chusters Herdelg",
+        "zone": "Brazo y antebrazo",
+        "duration": "2 sesiones",
+        "style": "Grabado / Dotwork"
+      }
+    ]
+  },
+  "reviews": {
+    "title": "Clientes que confían en nuestra tinta.",
+    "subtitle": "Opiniones reales sobre el trato, la limpieza del estudio y el resultado tras la cicatrización.",
+    "items": [
+      {
+        "quote": "\"Me hice la manga entera en blackwork y el nivel de detalle de las líneas y el puntillismo es increíble.\"",
+        "detail": "Estudio impecable en Écija, ambiente súper tranquilo y un trato cercano desde el primer boceto.",
+        "author": "Alejandro Morales",
+        "initials": "AM",
+        "style": "Blackwork"
+      },
+      {
+        "quote": "\"Buscaba una pieza de grabado mitológico y Chuster captó la idea a la perfección desde la primera consulta.\"",
+        "detail": "Todo el material estéril abierto delante de mí y unas pautas de curación clarísimas. Repetiré seguro.",
+        "author": "Elena Carmona",
+        "initials": "EC",
+        "style": "Grabado"
+      },
+      {
+        "quote": "\"La mejor experiencia tatuándome. Sin prisas, cuidando la colocación anatómica al milímetro.\"",
+        "detail": "La pieza cicatrizó uniforme, con negros profundos y sin perder ni un solo detalle fino.",
+        "author": "Javier Delgado",
+        "initials": "JD",
+        "style": "Realismo"
+      },
+      {
+        "quote": "\"Un estudio con mucha personalidad y profesionalidad. Desde fuera ya se nota el mimo que hay detrás.\"",
+        "detail": "Presupuesto claro por WhatsApp, puntualidad total y un resultado en la piel que supera cualquier expectativa.",
+        "author": "Sofía Benítez",
+        "initials": "SB",
+        "style": "Ornamental"
+      }
+    ]
+  },
+  "faq": [
+    {
+      "question": "¿Cómo funciona la señal para reservar cita?",
+      "answer": "Para bloquear día y cabina solicitamos una señal de 50 € (por Bizum, tarjeta o en el estudio) que se descuenta íntegramente del precio final del tatuaje. Si necesitas cambiar la fecha, avísanos con al menos 48 horas de antelación."
+    },
+    {
+      "question": "¿Qué cuidados debo seguir después de tatuarme?",
+      "answer": "Al terminar colocamos un parche protector transpirable o film según la pieza y te entregamos la guía escrita: lavado con jabón neutro, hidratación ligera sin exceso, evitar sol directo, piscina o mar durante 15 días y no rascar las costras."
+    },
+    {
+      "question": "¿Cuál es la edad mínima para tatuarse?",
+      "answer": "La edad mínima en nuestro estudio es de 18 años cumplidos, presentando DNI, NIE o pasaporte en vigor el día de la sesión. No realizamos tatuajes a menores aunque vengan acompañados."
+    },
+    {
+      "question": "¿Qué métodos de pago aceptáis en el estudio?",
+      "answer": "Aceptamos Bizum, tarjeta de débito/crédito y efectivo en el estudio. Todos los presupuestos se acuerdan previamente con total transparencia."
+    },
+    {
+      "question": "¿Hacéis cover-ups o proyectos de manga y espalda completa?",
+      "answer": "Sí. Envíanos una foto nítida con luz natural de la zona (o del tatuaje antiguo si es un cover-up) por WhatsApp y valoraremos el diseño, las sesiones necesarias y el presupuesto."
+    }
+  ],
+  "triage": {
+    "styles": ["Blackwork", "Grabado / Dotwork", "Realismo", "Oriental", "Cover-up", "A consultar"],
+    "slots": [
+      { "label": "Flexible", "value": "Flexible", "default": true },
+      { "label": "Mañana", "value": "Mañana (10:30–14:00)", "default": false },
+      { "label": "Tarde", "value": "Tarde (16:00–20:00)", "default": false }
+    ]
+  }
+}

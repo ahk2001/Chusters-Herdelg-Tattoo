@@ -1,0 +1,10 @@
+# Arquivos brutos e anotações locais (não enviar ao repositório)
+_raw/
+/*.mp4
+info.txt
+
+# Vercel / Sistema
+.vercel/
+.DS_Store
+Thumbs.db
+desktop.ini
